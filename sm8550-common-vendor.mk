@@ -418,7 +418,6 @@ PRODUCT_PACKAGES += \
     libEvrcSwCodec \
     libFileMux_proprietary \
     libGPMTEEC_vendor \
-    libGPQTEEC_vendor \
     libGPTEE_vendor \
     libGPreqcancel \
     libGPreqcancel_svc \
@@ -427,7 +426,6 @@ PRODUCT_PACKAGES += \
     libOpenCL \
     libPeripheralStateUtils \
     libQSEEComAPI \
-    libQTEEConnector_vendor \
     libQcelp13SwCodec \
     libQnnCpu \
     libQnnHtp \
@@ -845,7 +843,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qconfig@1.0 \
     vendor.qti.hardware.qdutils_disp@1.0 \
     vendor.qti.hardware.qseecom@1.0 \
-    vendor.qti.hardware.qteeconnector@1.0 \
     vendor.qti.hardware.radio.am-V1-ndk \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.atcmdfwd-V1-ndk \
@@ -1103,7 +1100,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.factory@1.0-service \
     vendor.qti.hardware.limits@1.2-service \
     vendor.qti.hardware.qseecom@1.0-service \
-    vendor.qti.hardware.qteeconnector@1.0-service \
     vendor.qti.hardware.sensorscalibrate@1.0-service \
     vendor.qti.hardware.soter@1.0-service \
     vendor.qti.hardware.trustedui@1.0-service-qti \
